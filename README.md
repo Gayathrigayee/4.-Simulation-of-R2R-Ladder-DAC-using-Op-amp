@@ -14,11 +14,13 @@ To Simulate R2R-Ladder DAC using Op-amp
 •	Click on the run option ->click advanced open ->select Ac analysis->enter the amplitude time delay stop time value.
 •	Click on the run option ->simulation window opens->place the probe ->output graph is obtained.
 
+**CIRCUIT DIAGRAM**
 
+<img width="1240" height="742" alt="image" src="https://github.com/user-attachments/assets/4bd16298-2e60-45c2-bd12-ce30174132bf" />
 
 **Output waveform**
+<img width="473" height="766" alt="image" src="https://github.com/user-attachments/assets/c335afb1-f31b-4060-b665-726e4a3fa730" />
 
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/6c0c18d5-4c38-4f6b-80a2-b6a52487299c" />
 
 
 **RESULT:**
